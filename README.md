@@ -2,6 +2,8 @@
 
 A minimal Asteroids clone built with Python and Pygame. Asteroids spawn from the edges of the screen, split when shot, and end the game on contact with the player.
 
+![Gameplay screenshot](screenshot.png)
+
 ## Features
 
 - Ship rotation, thrust, and shooting with a cooldown
